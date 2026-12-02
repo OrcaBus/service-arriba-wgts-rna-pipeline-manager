@@ -1,28 +1,23 @@
 ┌─────────────────────┬────────────────────────────────────────────────────────┐
-│ high                │ js-yaml: maxTotalMergeKeys does not limit CPU use for  │
-│                     │ empty merge sources                                    │
+│ critical            │ cross-spawn: Command injection on Windows when         │
+│                     │ spawning batch files                                   │
 ├─────────────────────┼────────────────────────────────────────────────────────┤
-│ Package             │ js-yaml                                                │
+│ Package             │ cross-spawn                                            │
 ├─────────────────────┼────────────────────────────────────────────────────────┤
-│ Vulnerable versions │ >=3.0.0 <3.15.2                                        │
+│ Vulnerable versions │ >=7.0.0 <7.1.0                                         │
 ├─────────────────────┼────────────────────────────────────────────────────────┤
-│ Patched versions    │ >=3.15.2                                               │
+│ Patched versions    │ >=7.1.0                                                │
 ├─────────────────────┼────────────────────────────────────────────────────────┤
-│ Paths               │ .>jest>@jest/core>@jest/reporters>@jest/               │
-│                     │ transform>babel-plugin-istanbul>@istanbuljs/load-nyc-  │
-│                     │ config>js-yaml                                         │
+│ Paths               │ .>@eslint/js>eslint>cross-spawn                        │
 │                     │                                                        │
-│                     │ .>jest>@jest/core>@jest/transform>babel-plugin-        │
-│                     │ istanbul>@istanbuljs/load-nyc-config>js-yaml           │
+│                     │ .>eslint>cross-spawn                                   │
 │                     │                                                        │
-│                     │ .>jest>@jest/core>jest-config>babel-jest>@jest/        │
-│                     │ transform>babel-plugin-istanbul>@istanbuljs/load-nyc-  │
-│                     │ config>js-yaml                                         │
+│                     │ .>jest>@jest/core>jest-changed-files>execa>cross-spawn │
 │                     │                                                        │
-│                     │ ... Found 100 paths, run `pnpm why js-yaml` for more   │
-│                     │ information                                            │
+│                     │ ... Found 17 paths, run `pnpm why cross-spawn` for     │
+│                     │ more information                                       │
 ├─────────────────────┼────────────────────────────────────────────────────────┤
-│ More info           │ https://github.com/advisories/GHSA-2883-xcg3-v3hh      │
+│ More info           │ https://github.com/advisories/GHSA-ghv9-86vm-4v8m      │
 └─────────────────────┴────────────────────────────────────────────────────────┘
 1 vulnerabilities found
-Severity: 1 high
+Severity: 1 critical
