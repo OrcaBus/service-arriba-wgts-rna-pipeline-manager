@@ -1,28 +1,54 @@
 ┌─────────────────────┬────────────────────────────────────────────────────────┐
-│ high                │ js-yaml: maxTotalMergeKeys does not limit CPU use for  │
-│                     │ empty merge sources                                    │
+│ moderate            │ node-semver has Regular Expression Denial of Service   │
+│                     │ (ReDoS) in range parsing                               │
 ├─────────────────────┼────────────────────────────────────────────────────────┤
-│ Package             │ js-yaml                                                │
+│ Package             │ semver                                                 │
 ├─────────────────────┼────────────────────────────────────────────────────────┤
-│ Vulnerable versions │ >=3.0.0 <3.15.2                                        │
+│ Vulnerable versions │ >=7.0.0 <7.8.6                                         │
 ├─────────────────────┼────────────────────────────────────────────────────────┤
-│ Patched versions    │ >=3.15.2                                               │
+│ Patched versions    │ >=7.8.6                                                │
 ├─────────────────────┼────────────────────────────────────────────────────────┤
 │ Paths               │ .>jest>@jest/core>@jest/reporters>@jest/               │
-│                     │ transform>babel-plugin-istanbul>@istanbuljs/load-nyc-  │
-│                     │ config>js-yaml                                         │
+│                     │ transform>babel-plugin-istanbul>istanbul-lib-          │
+│                     │ instrument>semver                                      │
 │                     │                                                        │
-│                     │ .>jest>@jest/core>@jest/transform>babel-plugin-        │
-│                     │ istanbul>@istanbuljs/load-nyc-config>js-yaml           │
+│                     │ .>jest>@jest/core>@jest/reporters>istanbul-lib-        │
+│                     │ instrument>semver                                      │
 │                     │                                                        │
-│                     │ .>jest>@jest/core>jest-config>babel-jest>@jest/        │
-│                     │ transform>babel-plugin-istanbul>@istanbuljs/load-nyc-  │
-│                     │ config>js-yaml                                         │
+│                     │ .>jest>@jest/core>@jest/reporters>istanbul-lib-        │
+│                     │ report>make-dir>semver                                 │
 │                     │                                                        │
-│                     │ ... Found 100 paths, run `pnpm why js-yaml` for more   │
+│                     │ ... Found 100 paths, run `pnpm why semver` for more    │
 │                     │ information                                            │
 ├─────────────────────┼────────────────────────────────────────────────────────┤
-│ More info           │ https://github.com/advisories/GHSA-2883-xcg3-v3hh      │
+│ More info           │ https://github.com/advisories/GHSA-rfgr-cjwv-66j6      │
 └─────────────────────┴────────────────────────────────────────────────────────┘
-1 vulnerabilities found
-Severity: 1 high
+┌─────────────────────┬────────────────────────────────────────────────────────┐
+│ moderate            │ node-semver has Regular Expression Denial of Service   │
+│                     │ (ReDoS) in range parsing                               │
+├─────────────────────┼────────────────────────────────────────────────────────┤
+│ Package             │ semver                                                 │
+├─────────────────────┼────────────────────────────────────────────────────────┤
+│ Vulnerable versions │ >=6.0.0 <6.3.2                                         │
+├─────────────────────┼────────────────────────────────────────────────────────┤
+│ Patched versions    │ >=6.3.2                                                │
+├─────────────────────┼────────────────────────────────────────────────────────┤
+│ Paths               │ .>jest>@jest/core>@jest/reporters>@jest/               │
+│                     │ transform>@babel/core>@babel/helper-compilation-       │
+│                     │ targets>semver                                         │
+│                     │                                                        │
+│                     │ .>jest>@jest/core>@jest/reporters>@jest/               │
+│                     │ transform>@babel/core>semver                           │
+│                     │                                                        │
+│                     │ .>jest>@jest/core>@jest/reporters>@jest/               │
+│                     │ transform>babel-plugin-istanbul>istanbul-lib-          │
+│                     │ instrument>@babel/core>@babel/helper-compilation-      │
+│                     │ targets>semver                                         │
+│                     │                                                        │
+│                     │ ... Found 100 paths, run `pnpm why semver` for more    │
+│                     │ information                                            │
+├─────────────────────┼────────────────────────────────────────────────────────┤
+│ More info           │ https://github.com/advisories/GHSA-rfgr-cjwv-66j6      │
+└─────────────────────┴────────────────────────────────────────────────────────┘
+2 vulnerabilities found
+Severity: 2 moderate
